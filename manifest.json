@@ -1,0 +1,9 @@
+{
+  "name": "FORTNITELEEK",
+  "short_name": "FORTNITELEEK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07070b",
+  "theme_color": "#8fe36b",
+  "icons": [{ "src": "assets/logo.jpg", "sizes": "512x512", "type": "image/jpeg" }]
+}
